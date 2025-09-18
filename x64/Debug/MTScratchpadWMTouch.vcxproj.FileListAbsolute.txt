@@ -1,0 +1,3 @@
+D:\使用者\User\Downloads\Windows-classic-samples-main\Windows-classic-samples-main\Samples\Win7Samples\Touch\MTScratchpadWMTouch\cpp\x64\Debug\MTScratchpadWMTouch.exe
+D:\使用者\User\Documents\棒球九宮格\MTScratchpadWMTouch\cpp\x64\Debug\MTScratchpadWMTouch.exe
+C:\Users\User\Desktop\cpp\x64\Debug\MTScratchpadWMTouch.exe

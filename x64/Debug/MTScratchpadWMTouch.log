@@ -1,0 +1,7 @@
+﻿cl : 命令列  warning D9035: 選項 'Gm' 已被取代，在未來的發行版本中將會移除
+  MTScratchpadWMTouch.cpp
+C:\Users\User\Desktop\cpp\MTScratchpadWMTouch.cpp(118,32): warning C4996: 'ctime': This function or variable may be unsafe. Consider using ctime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\User\Desktop\cpp\MTScratchpadWMTouch.cpp(135,69): warning C4100: 'outfile': 未參考的型式參數
+C:\Users\User\Desktop\cpp\MTScratchpadWMTouch.cpp(453,82): warning C4267: '引數': 將 'size_t' 轉換為 'int'，資料可能遺失
+C:\Users\User\Desktop\cpp\MTScratchpadWMTouch.cpp(100): warning C4701: 使用了可能未初始化的區域變數 'color'
+  MTScratchpadWMTouch.vcxproj -> C:\Users\User\Desktop\cpp\x64\Debug\MTScratchpadWMTouch.exe
